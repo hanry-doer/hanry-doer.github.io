@@ -206,7 +206,7 @@ a {
   background-color: #E7E4DC;
   border: 1px solid var(--border);
   overflow: hidden;
-  filter: grayscale(100%);
+  filter: grayscale(33%);
 }
 
 .portrait-frame img {
